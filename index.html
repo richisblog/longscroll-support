@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>长卷 技术支持与常见问题 / Long Scroll Support &amp; FAQ</title>
+  <style>
+    :root {
+      --paper: #F2EDE4;
+      --silk: #FAF7F1;
+      --ink: #2F2B27;
+      --wash: #8A8279;
+      --indigo: #5E7D7A;
+      --cinnabar: #B0614C;
+      --border: rgba(47, 43, 39, 0.12);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #1E1C1A;
+        --silk: #2A2724;
+        --ink: #ECE6DB;
+        --wash: #9C948A;
+        --indigo: #8FAAA6;
+        --cinnabar: #C9806B;
+        --border: rgba(236, 230, 219, 0.14);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Songti SC", "STSongti-SC", "Noto Serif CJK SC", Georgia, "Times New Roman", serif;
+      line-height: 1.75;
+      -webkit-text-size-adjust: 100%;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    .seal {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      background: var(--cinnabar);
+      color: #F7F2E8;
+      font-weight: 700;
+      font-size: 15px;
+      line-height: 1.1;
+      border-radius: 4px;
+      writing-mode: vertical-rl;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.55rem;
+      font-weight: 700;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--wash);
+      font-size: 0.92rem;
+    }
+    nav.lang-jump {
+      margin-top: 14px;
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    nav.lang-jump a {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 5px;
+      background: var(--silk);
+      border: 1px solid var(--border);
+      color: var(--indigo);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+    .card {
+      background: var(--silk);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 1.25rem;
+      color: var(--indigo);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+    }
+    h3 {
+      margin: 20px 0 10px;
+      font-size: 1.05rem;
+      color: var(--cinnabar);
+    }
+    h3:first-of-type {
+      margin-top: 8px;
+    }
+    details {
+      border-bottom: 1px solid var(--border);
+      padding: 10px 0;
+    }
+    details:last-of-type {
+      border-bottom: none;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      list-style-position: outside;
+      padding: 2px 0;
+    }
+    details p {
+      margin: 8px 0 4px;
+      color: var(--wash);
+      white-space: pre-line;
+      font-size: 0.95rem;
+    }
+    .contact-box {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: rgba(94, 125, 122, 0.06);
+      font-size: 0.94rem;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.9em;
+      background: rgba(138, 130, 121, 0.14);
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      color: var(--wash);
+      font-size: 0.85rem;
+    }
+    footer a {
+      color: var(--indigo);
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="seal" aria-hidden="true">长卷</div>
+      <h1>长卷 技术支持与常见问题<br>Long Scroll Support &amp; FAQ</h1>
+      <p class="subtitle">录一段滚动，得一幅长卷 · Record a scroll, get one long image</p>
+      <nav class="lang-jump" aria-label="Language navigation">
+        <a href="#zh">中文</a>
+        <a href="#en" lang="en">English</a>
+        <a href="privacy.html">隐私政策 / Privacy Policy</a>
+      </nav>
+    </header>
+
+    <section id="zh" class="card" lang="zh-Hans">
+      <h2>常见问题（中文）</h2>
+
+      <h3>录制与拼接</h3>
+      <details open>
+        <summary>怎么做出一张长图？</summary>
+        <p>1. 从控制中心打开“屏幕录制”。
+2. 进入要截的页面，匀速往下滑（往上滑也可以）。
+3. 到底后停一秒，结束录制。
+4. 回到长卷，选择拼接范围，等它拼好。</p>
+      </details>
+      <details>
+        <summary>怎样录得更好拼？</summary>
+        <p>匀速滑动，别一下跳过一整屏；到底后停一秒再结束；页面里的视频、动图越少越好。</p>
+      </details>
+      <details>
+        <summary>录完打开长卷，为什么没有自动拼接？</summary>
+        <p>自动打开需要三个条件：允许长卷读取相册；“设置”里开着“打开时自动拼接刚录完的录屏”；录制结束不超过 3 分钟。也可以直接点首页的“选择录屏”。</p>
+      </details>
+      <details>
+        <summary>长图里的红线是什么？</summary>
+        <p>表示那一段滑得太快，录屏里根本没有拍到，长卷不会编造内容。放慢一点重新录一遍就好。</p>
+      </details>
+      <details>
+        <summary>可以直接拼几张截图吗？</summary>
+        <p>可以。点首页底部的“拼截图”，选 2–20 张同一页面、前后有重叠的截图。</p>
+      </details>
+      <details>
+        <summary>拼接时可以切到别的 App 吗？</summary>
+        <p>iOS 26 及以上会在后台继续，并显示进度。更早的系统只能在后台多跑一小会儿，长录屏请停留在长卷里。</p>
+      </details>
+
+      <h3>编辑与分享</h3>
+      <details>
+        <summary>发到微信后变模糊或发不出去？</summary>
+        <p>很长的图会被聊天软件压缩。点分享按钮，选“分成多张照片”（尽量在空白处分开，一次最多 9 张发送），或选 PDF、ZIP 作为文件发送，画质不变。</p>
+      </details>
+      <details>
+        <summary>怎么遮住头像、姓名或号码？</summary>
+        <p>在长图页点“标注 · 模糊”，涂抹或框选要遮的地方。分享和保存的图片里是处理后的画面。分享前请自己检查一遍。</p>
+      </details>
+      <details>
+        <summary>画面右边的滚动条能去掉吗？</summary>
+        <p>点“去滚动条”。长卷用其他画面里同一位置的真实像素替换，找不到干净画面的地方保持原样。</p>
+      </details>
+
+      <h3>隐私与存储</h3>
+      <details>
+        <summary>我的内容会被上传吗？</summary>
+        <p>拼接、编辑和文字识别都在手机上完成。中国大陆商店版本不提供生成式 AI 功能，开发者收不到你的任何内容。其他地区版本中，只有当你自己选择第三方 AI 服务、填写密钥并使用 AI 功能时，相应的图片或文字才会发给那家服务商。</p>
+      </details>
+      <details>
+        <summary>长图存在哪里？删掉会怎样？</summary>
+        <p>存在长卷自己的空间里，可以在“设置 › 存储”查看大小。在长卷里删除长图不会影响相册里的原录屏；卸载 App 会一并删除长卷里的内容。需要长期保留的请“保存到照片”。</p>
+      </details>
+
+      <h3>联系与反馈</h3>
+      <div class="contact-box">
+        拼错了、用着别扭、想要新功能，都欢迎来信：<br>
+        邮箱：<a href="mailto:richisjin@gmail.com">richisjin@gmail.com</a><br>
+        来信时如能附上 App 版本号、系统版本、机型以及出错位置的截图，会排查得更快。
+      </div>
+    </section>
+
+    <section id="en" class="card" lang="en">
+      <h2>FAQ (English)</h2>
+
+      <h3>Recording and stitching</h3>
+      <details open>
+        <summary>How do I make a long image?</summary>
+        <p>1. Start Screen Recording from Control Center.
+2. Open the page and scroll steadily down (or up).
+3. Pause a second at the end, then stop.
+4. Come back to Long Scroll, choose the part, and wait for the stitch.</p>
+      </details>
+      <details>
+        <summary>How do I get clean results?</summary>
+        <p>Scroll at a steady pace and never skip a whole screen. Pause a second before stopping. Fewer videos and animations on the page help.</p>
+      </details>
+      <details>
+        <summary>Why didn't my recording open by itself?</summary>
+        <p>It needs photo access, “Stitch the latest recording on open” turned on in Settings, and a recording that ended within the last 3 minutes. You can always tap “Choose Recording”.</p>
+      </details>
+      <details>
+        <summary>What is the red line in my image?</summary>
+        <p>The scroll was too fast there: that content never appeared in the recording, and nothing is made up to fill it. Record again a little slower.</p>
+      </details>
+      <details>
+        <summary>Can I join screenshots instead?</summary>
+        <p>Yes. Tap “Join” at the bottom of the home screen and pick 2–20 overlapping screenshots of one page.</p>
+      </details>
+      <details>
+        <summary>Can I leave the app while it stitches?</summary>
+        <p>On iOS 26 and later it carries on in the background with a progress display. Earlier systems allow only a short while, so stay in the app for long recordings.</p>
+      </details>
+
+      <h3>Editing and sharing</h3>
+      <details>
+        <summary>My image turns blurry in chat apps.</summary>
+        <p>Chat apps shrink very long images. Tap Share and choose “Several photos” (cut in blank space where possible, sent up to 9 at a time), or send a PDF or ZIP file, which isn't recompressed.</p>
+      </details>
+      <details>
+        <summary>How do I hide names or numbers?</summary>
+        <p>Open “Draw · Blur” and brush or box what to hide. Saved and shared files contain the blurred picture. Check it before sending.</p>
+      </details>
+      <details>
+        <summary>Can the scroll bar be removed?</summary>
+        <p>Tap “Bars”. Pixels are replaced with the same spot from another frame; where there is no clean one, the original stays.</p>
+      </details>
+
+      <h3>Privacy and storage</h3>
+      <details>
+        <summary>Is my content uploaded?</summary>
+        <p>Stitching, editing and text recognition run on your iPhone. Generative AI features are not offered in the China mainland App Store, and the developer receives none of your content. In other regions, only if you choose a third-party AI service, enter your own key and use the AI features is the related picture or text sent to that provider.</p>
+      </details>
+      <details>
+        <summary>Where are long images kept?</summary>
+        <p>In the app's own storage (see Settings › Storage). Deleting one here doesn't touch the recording in Photos. Removing the app removes them, so save the ones you want to keep to Photos.</p>
+      </details>
+
+      <h3>Contact &amp; Feedback</h3>
+      <div class="contact-box">
+        Bad stitch, awkward step or a missing feature: write to us.<br>
+        Email: <a href="mailto:richisjin@gmail.com">richisjin@gmail.com</a><br>
+        Including your app version, iOS version, device model, and a screenshot of the spot helps a lot.
+      </div>
+    </section>
+
+    <footer>
+      <p>长卷 · Long Scroll · Developer: RICHIS · <a href="privacy.html">隐私政策 / Privacy Policy</a></p>
+    </footer>
+  </main>
+</body>
+</html>
